@@ -19,7 +19,8 @@
       1974751,
       1995596,
       2022920,
-      2035077
+      2035077,
+      2052883
     ],
     "C00901918": [
       1947090,
@@ -167,6 +168,14 @@
       "file_number": 2035077,
       "url": "https://docquery.fec.gov/csv/077/2035077.csv",
       "coverage_end": "2026-10-14",
+      "individual_rows": 0,
+      "itemized_cents": 0
+    },
+    {
+      "committee": "C00369033",
+      "file_number": 2052883,
+      "url": "https://docquery.fec.gov/csv/883/2052883.csv",
+      "coverage_end": "2026-11-23",
       "individual_rows": 0,
       "itemized_cents": 0
     },
