@@ -7,7 +7,8 @@
       2011132,
       2027577,
       2027782,
-      2039855
+      2039855,
+      2058744
     ],
     "C00369033": [
       1886923,
@@ -31,7 +32,8 @@
       1996198,
       2000910,
       2026455,
-      2039468
+      2039468,
+      2059013
     ]
   },
   "reports": [
@@ -90,6 +92,14 @@
       "coverage_end": "2026-10-14",
       "individual_rows": 70075,
       "itemized_cents": 805701612
+    },
+    {
+      "committee": "C00919084",
+      "file_number": 2058744,
+      "url": "https://docquery.fec.gov/csv/744/2058744.csv",
+      "coverage_end": "2026-11-23",
+      "individual_rows": 126326,
+      "itemized_cents": 1135055761
     },
     {
       "committee": "C00369033",
@@ -250,6 +260,14 @@
       "coverage_end": "2026-10-14",
       "individual_rows": 8635,
       "itemized_cents": 121721135
+    },
+    {
+      "committee": "C00901918",
+      "file_number": 2059013,
+      "url": "https://docquery.fec.gov/csv/013/2059013.csv",
+      "coverage_end": "2026-11-23",
+      "individual_rows": 20482,
+      "itemized_cents": 210842828
     }
   ]
 }
